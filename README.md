@@ -30,7 +30,7 @@ The app is HWID-locked. On first launch you'll be asked for a license key. Get o
 
 | Plan | Price | Devices |
 |------|-------|---------|
-| Lifetime | $100 | 3 |
+| Lifetime | $200 | 3 |
 
 ## Support
 
